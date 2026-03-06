@@ -1,0 +1,1 @@
+MONGO_URI=mongodb+srv://bizprintpro_db_user:Sarana2024@cluster0.u1ghydc.mongodb.net/sarana_shop?retryWrites=true&w=majority&appName=Cluster0
